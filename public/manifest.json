@@ -1,0 +1,22 @@
+{
+    "name": "Clout-Traders",
+    "short_name": "Ozy",
+    "description": "The Reputation Derivatives Layer suitable for High-Frequency Trading.",
+    "start_url": "/feed",
+    "display": "standalone",
+    "background_color": "#030303",
+    "theme_color": "#030303",
+    "icons": [
+        {
+            "src": "/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "orientation": "portrait"
+}

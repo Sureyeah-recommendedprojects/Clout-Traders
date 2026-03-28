@@ -1,0 +1,17 @@
+name: ozy-sentiment-node
+version: 1.0.0
+description: "AI-powered Sentiment Oracle for Clout-Traders. Fetches social data and pushes proof to Monad."
+author: "Ozy Labs"
+repository: "https://github.com/ozy-protocol/oracle"
+
+services:
+  oracle-agent:
+    build: .
+    ports:
+      - "8000:8000"
+    env:
+      - MONAD_RPC_URL=https://testnet-rpc.monad.xyz
+      - ORACLE_PRIVATE_KEY=${PRIVATE_KEY}
+    resources:
+      cpu: 2
+      memory: 4GB
